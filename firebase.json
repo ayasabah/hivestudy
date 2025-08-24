@@ -1,0 +1,49 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hive-9cc90",
+          "appId": "1:679558784862:android:b05c7730e3f3adacd1d1cf",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hive-9cc90",
+          "configurations": {
+            "android": "1:679558784862:android:b05c7730e3f3adacd1d1cf",
+            "ios": "1:679558784862:ios:5529e1f1208f1c2cd1d1cf",
+            "macos": "1:679558784862:ios:5529e1f1208f1c2cd1d1cf",
+            "web": "1:679558784862:web:92bd5831294d5461d1d1cf",
+            "windows": "1:679558784862:web:ae001c0162dbd2d2d1d1cf"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+      ]
+    }
+  ]
+}
